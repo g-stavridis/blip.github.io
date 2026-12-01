@@ -7,11 +7,18 @@ body_classes: page-category
   <div class="container">
     <div class="row justify-content-center">
       <div class="col-12">
+        {% assign category_label = page.title %}
+        {% case page.title %}
+          {% when "performance" %}{% assign category_label = "Performances:" %}
+          {% when "performance / installation" %}{% assign category_label = "Performances / Installations:" %}
+          {% when "site-specific installation" %}{% assign category_label = "Site-specific installations:" %}
+          {% when "workshop" %}{% assign category_label = "Workshops:" %}
+        {% endcase %}
         {% include framework/blocks/sections/heading.html
         title=page.title
         description=page.description
         image=page.image
-        badge=page.title
+        badge=category_label
         %}
       </div>
     </div>
