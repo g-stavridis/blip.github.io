@@ -16,7 +16,7 @@ concurrency:
 
 jobs:
   build:
-    runs-on: ubuntu-latest
+    runs-on: ubuntu-24.04
     steps:
       - name: Checkout
         uses: actions/checkout@v4
@@ -25,13 +25,18 @@ jobs:
         uses: ruby/setup-ruby@v1
         with:
           ruby-version: "3.1.7"
-          bundler-cache: true
+          bundler-cache: false
+
+      - name: Install dependencies
+        run: |
+          gem install bundler -v 2.4.10 --no-document
+          bundle _2.4.10_ install
 
       - name: Setup Pages
         uses: actions/configure-pages@v5
 
       - name: Build with Jekyll
-        run: bundle exec jekyll build --trace --verbose
+        run: bundle _2.4.10_ exec jekyll build --trace --verbose
         env:
           JEKYLL_ENV: production
 
@@ -42,7 +47,7 @@ jobs:
     environment:
       name: github-pages
       url: ${{ steps.deployment.outputs.page_url }}
-    runs-on: ubuntu-latest
+    runs-on: ubuntu-24.04
     needs: build
     steps:
       - name: Deploy to GitHub Pages
