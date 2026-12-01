@@ -23,5 +23,5 @@ Together they explore the inherent sound potential of materials, objects and ele
 
 [instagram](https://www.instagram.com/blipduo/){:target="_blank"} | 
 [fb](https://www.facebook.com/people/BLIP-duo/61553158751326/){:target="_blank"} | 
-[youtube](https://www.youtube.com/watch?v=R5fRUXCq-CU&list=PL9LzXXuboQl1WgpoHlR7MEWGSoufCy5oR){:target="_blank"} |
+[youtube](https://youtube.com/playlist?list=PL9LzXXuboQl1WgpoHlR7MEWGSoufCy5oR&si=YLlpKvvPCHol0aZI){:target="_blank"} |
 [e-mail](mailto:blipduo@gmail.com)
