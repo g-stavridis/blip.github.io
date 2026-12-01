@@ -58,6 +58,12 @@
   .heading-badge {
     font-family: $font-family-monospace;
     color: var(--color-primary);
+
+    span {
+      display: inline-block;
+      padding-top: 12px;
+      padding-bottom: 12px;
+    }
   }
 
   .heading-image {

@@ -3896,6 +3896,7 @@ html[data-mode="dark"] .partners img { filter: grayscale(100%) invert(100%); }
 .heading .heading-heading + .heading-description { margin-top: 20px; }
 @media (min-width: 768px) { .heading .heading-heading + .heading-description { margin-top: 30px; } }
 .heading .heading-badge { font-family: Fira Mono, SFMono-Regular, Menlo, Monaco, Consolas, "Courier New", monospace; color: var(--color-primary); }
+.heading .heading-badge span { display: inline-block; padding-top: 12px; padding-bottom: 12px; }
 .heading .heading-image { margin-top: 30px; }
 .heading .heading-image img { max-width: 100%; }
 
