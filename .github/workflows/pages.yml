@@ -42,6 +42,16 @@ jobs:
         env:
           JEKYLL_ENV: production
 
+      - name: Add build log to run summary
+        if: always()
+        run: |
+          if [[ -f jekyll-build.log ]]; then
+            echo '### Jekyll build log' >> "$GITHUB_STEP_SUMMARY"
+            echo '```text' >> "$GITHUB_STEP_SUMMARY"
+            tail -n 200 jekyll-build.log >> "$GITHUB_STEP_SUMMARY"
+            echo '```' >> "$GITHUB_STEP_SUMMARY"
+          fi
+
       - name: Upload build log
         if: always()
         uses: actions/upload-artifact@v4
