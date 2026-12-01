@@ -20,21 +20,34 @@ body_classes: page-category
 
 <div class="section pt-0">
   <div class="container">
-    {% assign category = page.title %}
-    {% for post in site.categories[category] %}
-    <div class="row">
-      <div class="col-12 col-md-8 mb-2">
-        {% include theme/cards/card-project.html
-        title=card.title
-        description=card.description
-        thumbnail=card.thumbnail
-        categories=card.categories
-        date=card.date
-        url=card.url
-        client=card.client
-        %}
-      </div>
-    </div>
+    {% assign category_slug = page.title | slugify %}
+    {% assign matching_projects = "" | split: "" %}
+    {% for project in site.projects %}
+      {% for project_category in project.categories %}
+        {% assign project_category_slug = project_category | slugify %}
+        {% if project_category_slug == category_slug %}
+          {% assign matching_projects = matching_projects | push: project %}
+          {% break %}
+        {% endif %}
+      {% endfor %}
     {% endfor %}
+
+    {% if matching_projects.size > 0 %}
+      <div class="row">
+        {% for card in matching_projects %}
+        <div class="col-12 col-md-6 mb-gutter">
+          {% include theme/cards/card-project.html
+          title=card.title
+          description=card.description
+          thumbnail=card.thumbnail
+          categories=card.categories
+          date=card.date
+          url=card.url
+          client=card.client
+          %}
+        </div>
+        {% endfor %}
+      </div>
+    {% endif %}
   </div>
 </div>

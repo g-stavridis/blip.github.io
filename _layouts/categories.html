@@ -20,20 +20,43 @@ body_classes: page-categories
 
 <div class="section strip-base">
   <div class="container">
+    {% assign category_names = "" | split: "" %}
+    {% assign category_slugs = "" | split: "" %}
+
+    {% for project in site.projects %}
+      {% for project_category in project.categories %}
+        {% assign project_category_slug = project_category | slugify %}
+        {% unless category_slugs contains project_category_slug %}
+          {% assign category_names = category_names | push: project_category %}
+          {% assign category_slugs = category_slugs | push: project_category_slug %}
+        {% endunless %}
+      {% endfor %}
+    {% endfor %}
+
     <div class="row">
-        {% for category in site.categories %}
-          {% assign category_name = category | first %}
-          {% assign category_slug = category_name | slugify %}
-          <div class="col-12 col-md-8 mb-2">
-            <h3 id="#{{ category_slug }}">{{ category_name }}</h3>
-            {% for post in site.categories[category_name] %}
-              <div>
-                <a href="{{ site.baseurl }}{{ post.url }}">{{post.title}}</a>
-              </div>
+      {% for category_name in category_names %}
+        {% assign category_slug = category_slugs[forloop.index0] %}
+        <div class="col-12 col-md-8 mb-2">
+          <h3 id="{{ category_slug }}">
+            <a href="{{ site.category_dir }}/{{ category_slug }}">{{ category_name }}</a>
+          </h3>
+          {% for project in site.projects %}
+            {% assign project_matches_category = false %}
+            {% for project_category in project.categories %}
+              {% assign project_category_slug = project_category | slugify %}
+              {% if project_category_slug == category_slug %}
+                {% assign project_matches_category = true %}
+                {% break %}
+              {% endif %}
             {% endfor %}
-          </div>
-        {% endfor %}
-      </div>
+            {% if project_matches_category %}
+              <div>
+                <a href="{{ project.url | relative_url }}">{{ project.title }}</a>
+              </div>
+            {% endif %}
+          {% endfor %}
+        </div>
+      {% endfor %}
     </div>
   </div>
 </div>
