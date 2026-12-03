@@ -3,7 +3,7 @@ layout: project-right # alternative layouts: project, project-left, project-righ
 title: "Aeolian Music"
 description: ""
 date: 2018-11-03T10:20:00Z
-weight: 3
+weight: 5
 thumbnail: "/assets/images/gen/projects/aeolian-music-1.jpeg"
 image: "/assets/images/gen/projects/aeolian-music-1.jpeg"
 categories: ["site-specific installation"]
