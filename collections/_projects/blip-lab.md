@@ -21,6 +21,12 @@ gallery:
   - image: "/assets/images/gen/projects/blip-orchestra-of-noises-2021-4.jpeg"
 gallery_limit: 9
 mobile_video_after_header: true
+workshop_venues:
+  - "Musical Yards Festival (GR)"
+  - "Music Village Festival (GR)"
+  - "Musical Fireplaces Festival (GR)"
+  - "FABRICA Handmade & Recycled Festival (GR)"
+  - "KSYME - Contemporary Music Research Center (GR)"
 
 youtube:
   - video: "FGW_SlUhmuA"
@@ -29,7 +35,7 @@ youtube:
 Workshops have been an integral part of BLIP's research and practice, grounded in playfulness, community sharing and a doing-it-together ethos. They are rooted in sound experimentation, DIY instrument making and music co-creation, exploring the latent sonic potential of materials, objects and spaces in search of music in everyday life and the environment.
 In every iteration, participants come into contact with instrument building, electronics, physics, soldering and circuit making. Rather than following a predetermined result, they are invited to develop their own ideas, work together and learn from each other.
 Collective methods of composing and performing are examined through graphic and verbal scores, conduction, rule-based systems and works by pioneering composers.
-Each workshop culminates in a site-specific performance or installation, shaped by an experimental, experiential and playful approach and open to people of any background and discipline.
+Each workshop culminates in a site-specific performance or installation, shaped by an experimental, experiential and playful approach and open to people of any background and discipline.  
 
 <!-- Workshop on sound experimentation, DIY instrument making and music co-creation.
 Musical Yards, Ikaria (GR), 2021.

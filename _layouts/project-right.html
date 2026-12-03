@@ -28,6 +28,16 @@ body_classes: page-project
         </div>
 
         <div class="content">{{ content }}</div>
+        {% if page.workshop_venues %}
+        <div class="content workshops-held">
+          <p>Workshops were held in:</p>
+          <ul>
+            {% for venue in page.workshop_venues %}
+            <li><em>{{ venue }}</em></li>
+            {% endfor %}
+          </ul>
+        </div>
+        {% endif %}
         <!-- 
         {% if page.date or page.client or page.role %}
         <div class="project-stats">

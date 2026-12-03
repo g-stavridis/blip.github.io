@@ -338,6 +338,16 @@ form input[type="submit"] {
   display: none;
 }
 
+.workshops-held {
+  color: dimgray;
+  margin: 0 0 12px;
+}
+
+.workshops-held p,
+.workshops-held ul {
+  margin: 0;
+}
+
 @include media-breakpoint-down(sm) {
   .videos .plyr--audio .plyr__volume input[type="range"] {
     display: none;
@@ -350,6 +360,7 @@ form input[type="submit"] {
 
   .mobile-video-after-header .project-copy-header,
   .mobile-video-after-header .project-copy .content,
+  .mobile-video-after-header .project-copy .workshops-held,
   .mobile-video-after-header .project-media .videos,
   .mobile-video-after-header .project-media .main-carousel {
     flex: 0 0 100%;
@@ -378,6 +389,10 @@ form input[type="submit"] {
   .mobile-video-after-header .project-media .main-carousel {
     order: 4;
     padding-bottom: 12px;
+  }
+
+  .mobile-video-after-header .project-copy .workshops-held {
+    order: 5;
   }
 }
 
