@@ -9088,6 +9088,7 @@ form input[type="submit"] { border: 3px solid; left: -10px; margin: 10px 0px; }
 .plyr--video.plyr--stopped .plyr__controls { display: none; }
 @media (min-width: 768px) { .plyr--video.plyr--stopped .plyr__controls { display: flex; } }
 
+@media (max-width: 767.98px) { .projects-list .mb-gutter { margin-bottom: 0 !important; } }
 :root { --plyr-color-main: rgba(255, 255, 0, 0.5); }
 
 .card-post { display: flex; flex-direction: column; height: 100%; padding: 0; overflow: hidden; position: relative; border-radius: 4px; }

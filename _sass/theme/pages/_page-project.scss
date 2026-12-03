@@ -464,6 +464,12 @@ form input[type="submit"] {
   }
 }
 
+@include media-breakpoint-down(md) {
+  .projects-list .mb-gutter {
+    margin-bottom: 0 !important;
+  }
+}
+
 // .plyr.plyr--stopped .plyr__controls {
 //   display: none
 // }
