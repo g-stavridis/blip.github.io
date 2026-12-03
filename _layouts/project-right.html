@@ -74,6 +74,11 @@ body_classes: page-project
           {% for item in page.youtube limit: limit %}
           <div class="js-player" id="plyr-1" data-plyr-provider="youtube" data-plyr-embed-id="{{ item.video }}"></div>
           {% endfor %}
+          {% if page.audio %}
+          <audio class="js-player" controls>
+            <source src="{{ page.audio | relative_url }}" type="audio/mpeg">
+          </audio>
+          {% endif %}
         </div>
       </div>
 

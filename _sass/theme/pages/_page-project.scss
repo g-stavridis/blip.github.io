@@ -325,6 +325,26 @@ form input[type="submit"] {
   margin: 20px 0px;
 }
 
+.videos .plyr--audio {
+  width: 100%;
+  border: 1px solid #4b5565;
+}
+
+.videos .plyr--audio .plyr__controls {
+  padding-left: 0;
+  padding-right: 0;
+}
+
+.videos .plyr--audio .plyr__menu {
+  display: none;
+}
+
+@include media-breakpoint-down(sm) {
+  .videos .plyr--audio .plyr__volume input[type="range"] {
+    display: none;
+  }
+}
+
 .plyr__poster {
   background-size: cover;
 }
@@ -333,7 +353,7 @@ form input[type="submit"] {
   margin: 20px 0px;
 }
 
-.plyr.plyr--stopped .plyr__controls {
+.plyr--video.plyr--stopped .plyr__controls {
   display: none;
 
   @include media-breakpoint-up(md) {
