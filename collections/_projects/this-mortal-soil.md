@@ -1,5 +1,5 @@
 ---
-layout: project-left # alternative layouts: project, project-left, project-right, project-top
+layout: project-right # alternative layouts: project, project-left, project-right, project-top
 title: "This Mortal Soil"
 description: ""
 date: 2025-11-03T10:20:00Z
@@ -10,13 +10,13 @@ categories: ["installation"]
 client: "installation - ceramic sonic research"
 # role: "Building Designer"
 gallery:
-  - image: "assets/images/gen/projects/BLIP-This-Mortal-Soil-7.jpg"
   - image: "assets/images/gen/projects/BLIP-This-Mortal-Soil-8.jpg"
-  - image: "assets/images/gen/projects/BLIP-This-Mortal-Soil-4.jpg"
   - image: "assets/images/gen/projects/BLIP-This-Mortal-Soil-6.jpg"
-  - image: "assets/images/gen/projects/BLIP-This-Mortal-Soil-5.jpg"
+  - image: "assets/images/gen/projects/BLIP-This-Mortal-Soil-7.jpg"
+  - image: "assets/images/gen/projects/BLIP-This-Mortal-Soil-4.jpg"
+  # - image: "assets/images/gen/projects/BLIP-This-Mortal-Soil-5.jpg"
   - image: "assets/images/gen/projects/BLIP-This-Mortal-Soil-2.jpg"
-gallery_limit: 7
+gallery_limit: 6
 
 youtube:
   # - video: "G5NtBMe8APA"
