@@ -9050,12 +9050,19 @@ form input[type="submit"] { border: 3px solid; left: -10px; margin: 10px 0px; }
 
 .videos { margin: 20px 0px; }
 
+.videos .plyr--audio { width: 100%; border: 1px solid #4b5565; }
+
+.videos .plyr--audio .plyr__controls { padding-left: 0; padding-right: 0; }
+
+.videos .plyr--audio .plyr__menu { display: none; }
+
+@media (max-width: 575.98px) { .videos .plyr--audio .plyr__volume input[type="range"] { display: none; } }
 .plyr__poster { background-size: cover; }
 
 .plyr--video { margin: 20px 0px; }
 
-.plyr.plyr--stopped .plyr__controls { display: none; }
-@media (min-width: 768px) { .plyr.plyr--stopped .plyr__controls { display: flex; } }
+.plyr--video.plyr--stopped .plyr__controls { display: none; }
+@media (min-width: 768px) { .plyr--video.plyr--stopped .plyr__controls { display: flex; } }
 
 :root { --plyr-color-main: rgba(255, 255, 0, 0.5); }
 
