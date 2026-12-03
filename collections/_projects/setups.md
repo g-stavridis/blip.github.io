@@ -1,6 +1,6 @@
 ---
 layout: project-left
-title: "Setups"
+title: "Hardoce Assembly"
 description: ""
 date: 2020-10-20
 weight: 4
@@ -10,6 +10,11 @@ client: "performance - DIY percussion & objects"
 categories: ["performance"]
 # role: "Building Designer"
 gallery:
+  - image:
+  - image:
+  - image:
+  - image:
+  - image:
   - image: "/assets/images/gen/projects/setups-1.jpeg"
   - image: "/assets/images/gen/projects/setups-7.jpeg"
   - image: "/assets/images/gen/projects/setups-3.jpeg"
@@ -19,6 +24,6 @@ youtube:
   - video: "B6upitnQ5Q8"
 ---
 
-In SETUPS, we bring in our solo setups in a contrasting, exploratory live set. Home-brewed electroacoustic micropercussion, electronics and amplified objects by Yorgos Stenos and diverted percussion instruments, objects and microphones by Yorgos Stavridis. Electronic and acoustic, hi-fi and lo-fi, combinations of textures, loops, rhythms, noise, microsounds and serene drones, all as interchangeable sound-blocks in cut-up like structures and improvisatory time holes.
+In *Hardcore Assembly*, BLIP sets up an altar of a paradoxical instrumentarium. Acoustic percussion, amplified objects, home-brewed circuits and diverted e-waste converge with oomfy-sounding lights, feedback, electromagnetic emissions and tingling sonic phenomena. Between healing and hardcore, sounds merge and mutate, instigating unexpected encounters, shifting structures and improvisatory time holes.
 
 <!-- {% include framework/shortcodes/youtube.html id='B6upitnQ5Q8' %} -->
