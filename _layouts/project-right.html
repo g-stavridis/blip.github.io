@@ -7,10 +7,11 @@ body_classes: page-project
 
 <div class="section">
   <div class="container">
-    <div class="row justify-content-center">
+    <div class="row justify-content-center{% if page.mobile_video_after_header %} mobile-video-after-header{% endif %}">
 
-      <div class="col-12 col-md-6">
+      <div class="col-12 col-md-6 project-copy">
 
+        <div class="project-copy-header">
         {% if page.title %}
         <div class="project-heading">
           <h1>{{ page.title }}</h1>
@@ -24,6 +25,7 @@ body_classes: page-project
           %}
         </div>
         {% endif %}
+        </div>
 
         <div class="content">{{ content }}</div>
         <!-- 
@@ -64,7 +66,7 @@ body_classes: page-project
         </div>
       </div> -->
 
-      <div class="col-12 col-md-6">
+      <div class="col-12 col-md-6 project-media">
         <div class="main-carousel">
           {% for item in page.gallery limit: limit %}
           <div class="carousel-cell"><img src="{{ item.image | relative_url }}" /></div>

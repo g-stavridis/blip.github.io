@@ -20,6 +20,7 @@ gallery:
   - image: "/assets/images/gen/projects/BLIP-MV-3.jpg"
   - image: "/assets/images/gen/projects/blip-orchestra-of-noises-2021-4.jpeg"
 gallery_limit: 9
+mobile_video_after_header: true
 
 youtube:
   - video: "FGW_SlUhmuA"
