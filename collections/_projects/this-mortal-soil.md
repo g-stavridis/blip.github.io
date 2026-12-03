@@ -17,7 +17,7 @@ gallery:
   # - image: "assets/images/gen/projects/BLIP-This-Mortal-Soil-5.jpg"
   - image: "assets/images/gen/projects/BLIP-This-Mortal-Soil-2.jpg"
 gallery_limit: 6
-audio: "/assets/audio/This-Mortal-Soil-Audio-EDIT.mp3"
+audio: "assets/audio/This-Mortal-Soil-Audio-edit-for-website.mp3"
 
 youtube:
   # - video: "G5NtBMe8APA"
