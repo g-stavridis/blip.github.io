@@ -468,6 +468,10 @@ form input[type="submit"] {
   .projects-list .mb-gutter {
     margin-bottom: 0 !important;
   }
+
+  .projects-list .row > .mb-gutter:last-child {
+    margin-bottom: $grid-gutter-width !important;
+  }
 }
 
 // .plyr.plyr--stopped .plyr__controls {
