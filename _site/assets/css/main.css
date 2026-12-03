@@ -9060,6 +9060,8 @@ form input[type="submit"] { border: 3px solid; left: -10px; margin: 10px 0px; }
 
 .workshops-held p, .workshops-held ul { margin: 0; }
 
+.content.workshops-held a { color: dimgray; }
+
 @media (max-width: 575.98px) { .videos .plyr--audio .plyr__volume input[type="range"] { display: none; }
   .mobile-video-after-header .project-copy, .mobile-video-after-header .project-media { display: contents; }
   .mobile-video-after-header .project-copy-header, .mobile-video-after-header .project-copy .content, .mobile-video-after-header .project-copy .workshops-held, .mobile-video-after-header .project-media .videos, .mobile-video-after-header .project-media .main-carousel { flex: 0 0 100%; max-width: 100%; padding: 0 15px; }
@@ -9068,7 +9070,17 @@ form input[type="submit"] { border: 3px solid; left: -10px; margin: 10px 0px; }
   .mobile-video-after-header .project-media .videos, .mobile-video-after-header .project-media .videos .plyr--video { margin: 0; }
   .mobile-video-after-header .project-copy .content { order: 3; }
   .mobile-video-after-header .project-media .main-carousel { order: 4; padding-bottom: 12px; }
-  .mobile-video-after-header .project-copy .workshops-held { order: 5; } }
+  .mobile-video-after-header .project-copy .workshops-held { order: 5; }
+  .mobile-presented-at-after-media .project-copy, .mobile-presented-at-after-media .project-media { display: contents; }
+  .mobile-presented-at-after-media .project-copy-header, .mobile-presented-at-after-media .project-commission, .mobile-presented-at-after-media .project-description, .mobile-presented-at-after-media .project-media .main-carousel, .mobile-presented-at-after-media .project-media .videos, .mobile-presented-at-after-media .project-copy .presented-at { flex: 0 0 100%; max-width: 100%; padding: 0 15px; }
+  .mobile-presented-at-after-media .project-copy-header { order: 1; }
+  .mobile-presented-at-after-media .project-commission { order: 2; }
+  .mobile-presented-at-after-media .project-description { order: 3; }
+  .mobile-presented-at-after-media .project-media .main-carousel { order: 4; }
+  .mobile-presented-at-after-media .project-media .videos { order: 5; }
+  .mobile-presented-at-after-media .project-media .videos { margin: 0; }
+  .mobile-presented-at-after-media .project-media .videos .plyr--video { margin: 20px 0; }
+  .mobile-presented-at-after-media .project-copy .presented-at { order: 6; } }
 .plyr__poster { background-size: cover; }
 
 .plyr--video { margin: 20px 0px; }

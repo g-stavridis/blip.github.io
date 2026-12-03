@@ -20,6 +20,11 @@ gallery:
   - image: "assets/images/gen/projects/BLIP-ZAP-LAB.jpg"
   - image: "/assets/images/gen/projects/blip-zap-gmea-march23-1.jpeg"
 gallery_limit: 8
+presented_at:
+  - "TV Control Centre (GR)"
+  - "KRAMA Festival (GR)"
+  - "L'Athanor (FR)"
+  - "Planktón (GR)"
 
 youtube:
   - video: "Q2CZ3CBMv2Y"

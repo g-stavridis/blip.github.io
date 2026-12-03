@@ -52,6 +52,16 @@ body_classes: page-project
         {% endif %}
 
         <div class="content">{{ content }}</div>
+        {% if page.presented_at %}
+        <div class="content workshops-held">
+          <p>Presented at:</p>
+          <ul>
+            {% for venue in page.presented_at %}
+            <li><em>{{ venue }}</em></li>
+            {% endfor %}
+          </ul>
+        </div>
+        {% endif %}
         <!-- 
         {% if page.date %}
           <div class="project-date">

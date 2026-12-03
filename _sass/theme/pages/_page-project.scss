@@ -348,6 +348,10 @@ form input[type="submit"] {
   margin: 0;
 }
 
+.content.workshops-held a {
+  color: dimgray;
+}
+
 @include media-breakpoint-down(sm) {
   .videos .plyr--audio .plyr__volume input[type="range"] {
     display: none;
@@ -393,6 +397,54 @@ form input[type="submit"] {
 
   .mobile-video-after-header .project-copy .workshops-held {
     order: 5;
+  }
+
+  .mobile-presented-at-after-media .project-copy,
+  .mobile-presented-at-after-media .project-media {
+    display: contents;
+  }
+
+  .mobile-presented-at-after-media .project-copy-header,
+  .mobile-presented-at-after-media .project-commission,
+  .mobile-presented-at-after-media .project-description,
+  .mobile-presented-at-after-media .project-media .main-carousel,
+  .mobile-presented-at-after-media .project-media .videos,
+  .mobile-presented-at-after-media .project-copy .presented-at {
+    flex: 0 0 100%;
+    max-width: 100%;
+    padding: 0 15px;
+  }
+
+  .mobile-presented-at-after-media .project-copy-header {
+    order: 1;
+  }
+
+  .mobile-presented-at-after-media .project-commission {
+    order: 2;
+  }
+
+  .mobile-presented-at-after-media .project-description {
+    order: 3;
+  }
+
+  .mobile-presented-at-after-media .project-media .main-carousel {
+    order: 4;
+  }
+
+  .mobile-presented-at-after-media .project-media .videos {
+    order: 5;
+  }
+
+  .mobile-presented-at-after-media .project-media .videos {
+    margin: 0;
+  }
+
+  .mobile-presented-at-after-media .project-media .videos .plyr--video {
+    margin: 20px 0;
+  }
+
+  .mobile-presented-at-after-media .project-copy .presented-at {
+    order: 6;
   }
 }
 

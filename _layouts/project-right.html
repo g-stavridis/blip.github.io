@@ -7,7 +7,7 @@ body_classes: page-project
 
 <div class="section">
   <div class="container">
-    <div class="row justify-content-center{% if page.mobile_video_after_header %} mobile-video-after-header{% endif %}">
+    <div class="row justify-content-center{% if page.mobile_video_after_header %} mobile-video-after-header{% endif %}{% if page.mobile_presented_at_after_media %} mobile-presented-at-after-media{% endif %}">
 
       <div class="col-12 col-md-6 project-copy">
 
@@ -27,7 +27,22 @@ body_classes: page-project
         {% endif %}
         </div>
 
-        <div class="content">{{ content }}</div>
+        {% if page.commissioned_by %}
+        <div class="content workshops-held project-commission">
+          <p>Commissioned by <a href="{{ page.commissioned_by_url }}" target="_blank" rel="noopener noreferrer">{{ page.commissioned_by }}</a></p>
+        </div>
+        {% endif %}
+        <div class="content project-description">{{ content }}</div>
+        {% if page.presented_at %}
+        <div class="content workshops-held presented-at">
+          <p>Presented at:</p>
+          <ul>
+            {% for venue in page.presented_at %}
+            <li><em>{{ venue }}</em></li>
+            {% endfor %}
+          </ul>
+        </div>
+        {% endif %}
         {% if page.workshop_venues %}
         <div class="content workshops-held">
           <p>Workshops were held in:</p>

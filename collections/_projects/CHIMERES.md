@@ -20,6 +20,14 @@ gallery:
   - image: "/assets/images/gen/projects/blip-chimeres-6.jpg"
   - image: "/assets/images/gen/projects/blip-chimeres-10.jpg"
 gallery_limit: 9
+mobile_presented_at_after_media: true
+presented_at:
+  - "SUBSET Festival (GR)"
+  - "Orila Records - Panorila IV (GR)"
+  - "The Safest Place in Town (GR)"
+  - "Music Village Festival (GR)"
+commissioned_by: "Athens Epidaurus Festival 2025"
+commissioned_by_url: "https://aefestival.gr/festival_events/blip/?lang=en"
 
 youtube:
   - video: "D2-MXa5pmPQ"

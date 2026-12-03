@@ -20,6 +20,12 @@ gallery:
   # - image: "/assets/images/gen/projects/setups-7.jpeg"
   - image: "/assets/images/gen/projects/setups-3.jpeg"
 gallery_limit: 7
+presented_at:
+  - "ELEYSIS Festival (GR)"
+  - "COSMIC THEATRE Exhibition (GR)"
+  - "ISOM Festival (GR)"
+  - "Musical Fireplaces Festival (GR)"
+  - "Pugnant Film Series (GR)"
 
 youtube:
   # - video: "B6upitnQ5Q8"
