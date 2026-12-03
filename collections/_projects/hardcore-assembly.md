@@ -6,7 +6,7 @@ date: 2022-10-20
 weight: 3
 thumbnail: "/assets/images/gen/projects/BLIP-COSMIC-THEATER-2.jpg"
 image: "/assets/images/gen/projects/BLIP-COSMIC-THEATER-2.jpg"
-client: "performance - DIY percussion & objects"
+client: "performance - circuits, percussion & objects"
 categories: ["performance"]
 # role: "Building Designer"
 gallery:
@@ -16,10 +16,10 @@ gallery:
   - image: "assets/images/gen/projects/BLIP-Cosmic-Theater-5.jpg"
   - image: "assets/images/gen/projects/BLIP-Cosmic-Theater-table.jpg"
   - image: "assets/images/gen/projects/BLIP-Cosmic-Theater-6.jpg"
-  - image: "/assets/images/gen/projects/setups-1.jpeg"
-  - image: "/assets/images/gen/projects/setups-7.jpeg"
+  # - image: "/assets/images/gen/projects/setups-1.jpeg"
+  # - image: "/assets/images/gen/projects/setups-7.jpeg"
   - image: "/assets/images/gen/projects/setups-3.jpeg"
-gallery_limit: 9
+gallery_limit: 7
 
 youtube:
   # - video: "B6upitnQ5Q8"
