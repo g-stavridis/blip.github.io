@@ -2,8 +2,8 @@
 layout: project-right
 title: "Orchestra of Noises"
 description: ""
-date: 2018-11-03T10:20:00Z
-weight: 1
+date: 2023-11-03T10:20:00Z
+weight: 4
 thumbnail: "/assets/images/gen/projects/ofn-1.jpeg"
 image: "/assets/images/gen/projects/ofn-1.jpeg"
 categories: ["workshop"]

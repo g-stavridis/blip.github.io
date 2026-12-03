@@ -2,8 +2,8 @@
 layout: project-right
 title: "Chimeres"
 description: ""
-date: 2018-11-03T10:20:00Z
-weight: 1
+date: 2021-11-03T10:20:00Z
+weight: 9
 thumbnail: "/assets/images/gen/projects/blip-chimeres-cover-edit.jpeg"
 image: "/assets/images/gen/projects/oblip-chimeres-1.jpg"
 categories: ["performance / installation"]
